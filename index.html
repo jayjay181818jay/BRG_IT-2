@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Class 12 Programs</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; }
+    nav { margin-bottom: 20px; }
+    nav a {
+      margin-right: 10px;
+      text-decoration: none;
+      color: blue;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+    section {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin-bottom: 30px;
+      background-color: #f9f9f9;
+    }
+    h2 {
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 5px;
+    }
+    pre {
+      background-color: #eee;
+      padding: 10px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Class 12 IT Programs</h1>
+
+  <nav>
+    <a href="#program1">Program 1</a>
+    <a href="#program2">Program 2</a>
+    <a href="#program3">Program 3</a>
+    <a href="#program4">Program 4</a>
+    <a href="#program5">Program 5</a>
+    <a href="#program6">Program 6</a>
+    <a href="#program7">Program 7</a>
+    <a href="#program8">Program 8</a>
+    <a href="#program9">Program 9</a>
+    <a href="#program10">Program 10</a>
+    <a href="#program11">Program 11</a>
+  </nav>
+
+  <section id="program1">
+    <h2>Program 1: SOP 2 create a web page using HTML and CSS code to design a web page as the layout displayed below</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Tourist places&lt;/title&gt;
+&lt;style&gt;
+section{background-color:yellow;width:50%;height:50%;
+float:left;color:black;font-size:30px;
+outline-style:solid;}
+aside{background-color:pink;width:50%;height:50%;
+float:right;color:black;
+font-size:30px;outline-style:soild;}
+aside{background-color:pink;width:50%;height:50%;
+float:right;color:black;
+font-size:30px;outline-style:solid;}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header
+style="background-color:lightblue;color:deeppink;text-align:center;
+height:30%;width:100%;font-size:50px;outline-style:solid"&gt;Tourist places
+&lt;/header&gt;
+&lt;header&gt;
+&lt;section&gt;
+&lt;b&gt;City&lt;/b&gt;
+&lt;ol&gt;
+&lt;li&gt;Pune&lt;/li&gt;
+&lt;li&gt;Banglore&lt;/li&gt;
+&lt;li&gt;Hyderabad&lt;/li&gt;
+&lt;li&gt;Delhi&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/section&gt;
+&lt;aside&gt;
+&lt;p&gt;Tourist places in pune&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Shaniwarwada&lt;/li&gt;
+&lt;li&gt;Kelkar museum&lt;/li&gt;
+&lt;li&gt;Sinhgad fort&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/aside&gt;
+&lt;/header&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </section>
+
+  <section id="program2">
+    <h2>Program 2:Sop5 use of audio on web pages using HTML5</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+&lt;h1&gt;The audio element&lt;/h1&gt;
+&lt;p&gt;Click on the play button to play a sound&lt;/p&gt;
+&lt;audio controls autoplay loop&gt;
+&lt;source src="horse.ogg"type="audio/ogg"&gt;
+&lt;source src="horse.mp3"type="audio/ogg"&gt;
+Your browser does not support the audio element.
+&lt;/audio&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </section>
+
+  <section id="program3">
+    <h2>Program 3: Sop6 use of video on web pages using HTML5</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+&lt;h1&gt;The video element&lt;/h1&gt;
+&lt;video width="360" height="240" controls autoplay loop&gt;
+&lt;source src="movie.mp4" type="video/mp4"&gt;
+&lt;source src="movie.ogg" type="video/mp4"&gt;
+Your browser does not support video tag.
+&lt;/video&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </section>
+
+  <section id="program4">
+    <h2>Program 4: SOP 7 navigation on a image using client side image mapping in web page using HTML5</h2>
+    <pre>
+// C++ Example
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+&lt;h1&gt;Client-side image mapping&lt;/h1&gt;
+&lt;img src="map_image.jpg" usemap="#image-map"&gt;
+&lt;map name="image-map"&gt;
+&lt;area shape="rect" coords="34,44,270,350" href="https://example.com" alt="Example" target="_blank"&gt;
+&lt;/map&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </section>
+
+  <section id="program5">
+    <h2>Program 5: SOP 1</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;script type="text/javascript"&gt;
+function stmsg()
+{
+s=window.status="welcome to javascript program"
+}
+function f1()
+{document.bgColor="red"
+window.setTimeout("f2()",1200)
+}
+function f2()
+{document.bgColor="green"
+window.setTimeout("f3()",1200)
+}
+function f3()
+{document.bgColor="blue"
+window.setTimeout("f4()",1200)
+}
+function f4()
+{document.bgColor="orange"
+window.setTimeout("f5()",1200)
+}
+function f5()
+{document.bgColor="lime"
+window.setTimeout("f6()",1200)
+}
+function f6()
+{document.bgColor="gold"
+window.setTimeout("f7()",1200)
+}
+function f7()
+{document.bgColor="skyblue"
+window.setTimeout("f1()",1200)
+}
+&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;CHANGE BACKGROUND COLOR AFTER 5 SECOND AUTOMATICALLY&lt;/h1&gt;
+&lt;input type="button" value="change background color"onmouseover="f1()"&gt;
+&lt;input type="button" value="status bar message" onClick="stmgs()"&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </section>
+
+  <section id="program6">
+    <h2>Program 6:Sop3 create event driven JavaScript program for the following makes use of appropriate variables JavaScript inbuilt string functions and control structures</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Sop 3 JavaScript Count vowel&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;form name="form1"&gt;
+&lt;h1&gt;Enter the String whose vowel is to be counted&lt;/h1&gt;
+&lt;input type="text" name="text1"&gt;
+&lt;input type="button" name="btn_checkvowel" value="click to count"
+onclick="count()"&gt;
+&lt;/form&gt;
+&lt;script type="text/javascript"&gt;
+function count()
+{
+var i,ch,str,counter=0;
+str=form1.text1.value;
+for(i=0;i&lt;str.length;i++)
+{
+ch=str.charAt(i);
+if(ch=='A'||ch=='a'||ch=='e'||ch=='E'||ch=='i'||ch=='I'||ch=='o'||ch=='O'||ch=='u'||ch=='U')
+counter++;
+}
+document.write("Inputed string by the user:-"+str);
+document.write("&lt;br&gt;");
+document.write("Length of the string:-"+str.length);document.write("&lt;br&gt;");
+document.write("Number of Vowels in Entered String is:-"+counter);
+document.write("&lt;br&gt;");
+}
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </section>
+
+  <section id="program7">
+    <h2>Program 7: SOP 4 create event driven JavaScript program for the following make use of appropriate variable JavaScript inbuilt string functions and control structures</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;JavaScript SOP 4 Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;form name="f1"&gt;
+Enter the string to check it is palindrome or not!&lt;br&gt;
+&lt;input type="text" name="t1"&gt;&lt;br&gt;&lt;br&gt;
+&lt;input type="button" name="check_palin" value="Check String"
+onClick="chk_palindrome()"&gt;
+&lt;/form&gt;
+&lt;script type="text/javascript"&gt;
+function chk_palindrome()
+{
+var str,str_case,i,len;
+str=f1.t1.value;
+str_case=str.toLowerCase();
+len=str_case.length;
+var p=1;
+for(i=0;i&lt;len/2;i++)
+{if(str_case.charAt(i)!=str_case.charAt(len-1-i))
+{p=0;break;}
+}
+if(p==1)
+{alert("Entered String Is Palindrome");}
+else
+{alert("Entered String Is Not Palindrome")}
+}
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </section>
+
+  <section id="program8">
+    <h2>Program 8: Sop6 create JavaScript program which computes average marks of the students from the user, calculate average marks, and determine the corresponding grades</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;sop6 javascript program&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;JavaScript program to compute average marks of subjects&lt;/h1&gt;
+&lt;form name="form1"&gt;
+&lt;p&gt;Enter marks of subjects of student&lt;br&gt;&lt;br&gt;
+English marks&lt;input type="text" name="txt_eng"&gt;&lt;br&gt;&lt;br&gt;
+Physics marks&lt;input type="text" name="txt_phy"&gt;&lt;br&gt;&lt;br&gt;
+Chemistry marks&lt;input type="text" name="txt_chem"&gt;&lt;br&gt;&lt;br&gt;
+IT marks&lt;input type="text" name="txt_it"&gt;&lt;br&gt;&lt;br&gt;
+Maths marks&lt;input type="text" name="txt_math"&gt;&lt;br&gt;&lt;br&gt;
+Geography marks&lt;input type="text" name="txt_geo"&gt;&lt;br&gt;&lt;br&gt;
+&lt;input type="submit" value="calculate average &amp; print grade" onClick="calculate_grade()"&gt;
+&lt;/form&gt;
+&lt;script type="text/javascript"&gt;
+function calculate_grade()
+{
+var m1,m2,m3,m4,m5,m6,avg;
+m1=parseInt(form1.txt_eng.value);
+m2=parseInt(form1.txt_phy.value);
+m3=parseInt(form1.txt_chem.value);
+m4=parseInt(form1.txt_it.value);
+m5=parseInt(form1.txt_math.value);
+m6=parseInt(form1.txt_geo.value);
+avg=(m1+m2+m3+m4+m5+m6)/6; // compute the average of six subjects of student
+alert("Average mark of students for six subjects is: " + avg);
+var grade;
+if(avg >= 91 && avg <= 100)
+{
+grade = 'A+';
+}
+else if(avg >= 81 && avg <= 90)
+{
+grade = 'A';
+}
+else if(avg >= 71 && avg <= 80)
+{
+grade = 'B';
+}
+else if(avg >= 61 && avg <= 70)
+{
+grade = 'C';
+}
+else if(avg >= 35 && avg <= 60)
+{
+grade = 'D';
+}
+else
+{
+grade = 'F';
+}
+alert("Grade of the student is: " + grade);
+}
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </section>
+
+  <section id="program9">
+    <h2>Program 9: SOP 1 write a PHP program to check if a person is eligible to vote or not. The program should include the following</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Eligible To Vote Or Not&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;form action="" method="post"&gt;
+&lt;h2 align="center"&gt;Checking Vote Eligibility&lt;/h2&gt;
+Enter name: &lt;input type="text" name="name1" placeholder="Enter your name"&gt;&lt;br&gt;&lt;br&gt;
+Enter age: &lt;input type="text" name="age1" placeholder="Enter your age"&gt;&lt;br&gt;&lt;br&gt;
+&lt;input type="submit" name="submit" value="Submit"&gt;
+&lt;/form&gt;
+&lt;?php
+if(isset($_POST['submit']))
+{
+vote();
+}
+function vote()
+{
+$n = $_POST['name1'];
+$a = $_POST['age1'];
+if($a >= 18)
+{
+echo $n . ", you are eligible for vote.";
+}
+else
+{
+echo $n . ", you are not eligible for vote.";
+}
+}
+?&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </section>
+
+  <section id="program10">
+    <h2>Program 10: SOP 2 Write a PHP function to count the number of vowels (a, e, i, o, u) in a string entered by the user using an HTML form</h2>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+&lt;form action="" method="post"&gt;
+&lt;h2&gt;Search Vowel in a String&lt;/h2&gt;
+&lt;b&gt;Enter string&lt;/b&gt;: &lt;input type="text" name="string1"&gt;&lt;br&gt;&lt;br&gt;
+&lt;input type="submit" name="submit" value="Submit"&gt;
+&lt;/form&gt;
+&lt;?php
+if(isset($_POST['submit']))
+{
+$string = strtolower($_POST['string1']);
+$vowels = array('a', 'e', 'i', 'o', 'u');
+$len = strlen($string);
+$num = 0;
+for($i = 0; $i &lt; $len; $i++)
+{
+if(in_array($string[$i], $vowels))
+{
+$num++;
+}
+}
+echo "&lt;BR&gt;Number of Vowels: " . $num;
+}
+?&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+  </section>
+
+  <section id="program11">
+    <h2>Program 11: SOP 4 write a PHP program to save marks of English, Hindi, Marathi, Maths, and Information Technology in an array and display the marks of individual subjects along with total marks and percentage</h2>
+    <pre>
+&lt;?php
+$subject_marks = array('english' => 56, 'hindi' => 76, 'marathi' => 56, 'maths' => 57, 'IT' => 78);
+$total_marks = $subject_marks['english'] + $subject_marks['hindi'] + $subject_marks['marathi'] + $subject_marks['maths'] + $subject_marks['IT'];
+echo "English: " . $subject_marks['english'];
+echo "&lt;br&gt;Hindi: " . $subject_marks['hindi'];
+echo "&lt;br&gt;Marathi: " . $subject_marks['marathi'];
+echo "&lt;br&gt;Maths: " . $subject_marks['maths'];
+echo "&lt;br&gt;IT: " . $subject_marks['IT'];
+echo "&lt;br&gt;&lt;br&gt;Total: " . $total_marks;
+$percentage = $total_marks / 5;
+echo "&lt;br&gt;Percentage: " . $percentage;
+?&gt;
+    </pre>
+  </section>
+
+</body>
+</html>
